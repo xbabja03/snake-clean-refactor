@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SnakeGame.Core", "src\SnakeGame.Core\SnakeGame.Core.csproj", "{8DA43829-61D7-4D82-A9EE-5B1FB85EBE6B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SnakeGame.Console", "src\SnakeGame.Console\SnakeGame.Console.csproj", "{63141625-C29A-407D-B163-40EF62C66E05}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SnakeGame.Core.Tests", "tests\SnakeGame.Core.Tests\SnakeGame.Core.Tests.csproj", "{5181F1A7-3070-40C7-8EA3-31903C1BDE08}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {8DA43829-61D7-4D82-A9EE-5B1FB85EBE6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {8DA43829-61D7-4D82-A9EE-5B1FB85EBE6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {8DA43829-61D7-4D82-A9EE-5B1FB85EBE6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {8DA43829-61D7-4D82-A9EE-5B1FB85EBE6B}.Release|Any CPU.Build.0 = Release|Any CPU
+        {63141625-C29A-407D-B163-40EF62C66E05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {63141625-C29A-407D-B163-40EF62C66E05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {63141625-C29A-407D-B163-40EF62C66E05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {63141625-C29A-407D-B163-40EF62C66E05}.Release|Any CPU.Build.0 = Release|Any CPU
+        {5181F1A7-3070-40C7-8EA3-31903C1BDE08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {5181F1A7-3070-40C7-8EA3-31903C1BDE08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {5181F1A7-3070-40C7-8EA3-31903C1BDE08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {5181F1A7-3070-40C7-8EA3-31903C1BDE08}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal
